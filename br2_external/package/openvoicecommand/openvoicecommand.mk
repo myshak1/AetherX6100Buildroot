@@ -4,7 +4,7 @@
 #
 ################################################################################
 
-OPENVOICECOMMAND_VERSION = v0.2.0
+OPENVOICECOMMAND_VERSION = v0.2.1
 OPENVOICECOMMAND_SITE = https://github.com/OpenX6100/OpenVoiceCommand
 OPENVOICECOMMAND_SITE_METHOD = git
 OPENVOICECOMMAND_LICENSE = GPL-3.0+ (ovcd), Apache-2.0 (Vosk and its model), \
